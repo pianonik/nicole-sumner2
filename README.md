@@ -12,9 +12,10 @@ Plain HTML + CSS + a little vanilla JS — no build step, no dependencies. Same 
 
 ```
 nicole-sumner2/
-├── index.html        # Home: hero, "what is it", four audiences, Play Wheel feature, CTA
-├── why-play.html     # The "Why Play?" manifesto + "what play is" + Play Wheel
+├── index.html        # Home: hero, "what is it", four audiences, Play Wheel, play-statement band, CTA
+├── why-play.html     # "Why Play?" manifesto + "what play is" + Play Statements (+ rhizome poster)
 ├── playshops.html    # 7 featured Playshops + spoken-word section + full 6-theme menu
+├── resources.html    # Play library: films, organizations & journals, frameworks, books
 ├── about.html        # Bio, publications, testimonials
 ├── css/style.css     # Brand palette + all components
 ├── js/main.js        # Mobile nav, rotating hero word, footer year

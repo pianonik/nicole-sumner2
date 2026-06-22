@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-06-22 — Added Resources page, Play Statements, and rhizome posters
+
+**Nicole:** "add these to the mix in a way that makes sense: Nicole's Play Wheel_web work by Rebecca · Twitter_My Posters · My Play Statements copy.docx · Sumner_Play Resources list copy.docx"
+
+**Claude:** Reviewed all four sources and folded each in where it fit:
+- **New `resources.html`** — built from the Play Resources list: Films on Play, Films on School Change, Organizations & Journals, Frameworks & Institutes, and Books, with live links. Added "Resources" to the nav and footer of every page.
+- **Play Statements** — added a dark "Play statements" band to `why-play.html` (arts→play→healing; play-informed vs. trauma-informed teaching; the Shawn Ginwright play-deficit stat callout) and a lighter "play-informed teaching" band to the home page.
+- **Rhizome posters** — optimized her own "Rhizomatic Play" and "Play challenges us to know our privilege" posters into `assets/img/` and used them in the statements bands.
+- **Rebecca's Play Wheel PDFs** — these are the outer-ring *print template* only; the existing photo shows the complete wheel, so it stays. The PDFs were kept as source.
+- Moved all four sources into the project folder (gitignored, kept on disk). Verified all pages serve and assets resolve, then pushed.
+
 ## 2026-06-22 — Moved to ~/Developer/nicole-sumner2 and built the static site
 
 **Nicole:** "Look at ~/Developer/nicole-sumner - we did a static site there the other day with similar content. Move this folder to ~/Developer/nicole-sumner2 and start building from there - do a similar thing with github pages"

@@ -216,6 +216,42 @@ section.block { padding: 5rem 0; }
 .play-is { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px,1fr)); gap: 0.7rem; margin-top: 1.5rem; }
 .play-is span { background: var(--card); border: 2px solid var(--black); border-radius: 100px; padding: 0.5rem 1rem; font-weight: 600; font-size: 0.9rem; }
 
+/* ---------------- PLAY STATEMENTS ---------------- */
+.statements { background: var(--black); color: var(--paper); }
+.statements .section-head h2 { color: #fff; }
+.statements .kicker { color: var(--cyan-bright); }
+.stmt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: start; }
+.stmt {
+  font-family: var(--font-display); font-weight: 700; font-style: italic;
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.32; color: var(--paper);
+  border-left: 5px solid var(--red); padding: 0.2rem 0 0.2rem 1.2rem;
+}
+.stmt.cyan { border-color: var(--cyan-bright); }
+.stmt.orange { border-color: var(--orange); }
+.stat-callout {
+  grid-column: 1 / -1; background: var(--red); color: #fff; border: 2px solid var(--paper);
+  border-radius: 6px; padding: 1.6rem 1.8rem; margin-top: 0.6rem;
+}
+.stat-callout p { font-size: 1.08rem; line-height: 1.5; color: #fff; }
+.stat-callout cite { display: block; margin-top: 0.7rem; font-style: normal; font-family: var(--font-display); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--black); }
+
+/* ---------------- RESOURCES ---------------- */
+.res-group { margin-bottom: 2.6rem; }
+.res-group h2 {
+  font-family: var(--font-display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(1.3rem, 2.6vw, 1.9rem); letter-spacing: -0.01em; line-height: 1.05;
+  padding-bottom: 0.5rem; border-bottom: 4px solid var(--rc, var(--red)); margin-bottom: 1.1rem;
+}
+.res-list { list-style: none; display: grid; gap: 0.55rem; }
+.res-list li { font-size: 0.98rem; color: var(--ink-soft); padding-left: 1.1rem; position: relative; line-height: 1.45; }
+.res-list li::before { content: '▹'; position: absolute; left: 0; color: var(--rc, var(--red)); font-weight: 700; }
+.res-list li b { color: var(--ink); font-weight: 600; }
+.res-list a { color: var(--cyan-deep); font-weight: 600; text-decoration: none; }
+.res-list a:hover { text-decoration: underline; }
+.res-cols { columns: 2; column-gap: 2.4rem; }
+.res-cols .res-list li { break-inside: avoid; margin-bottom: 0.55rem; }
+@media (max-width: 760px) { .res-cols { columns: 1; } .stmt-grid { grid-template-columns: 1fr; } }
+
 /* ---------------- CTA STRIP ---------------- */
 .cta { background: var(--red); color: #fff; text-align: center; }
 .cta h2 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.04; margin-bottom: 1rem; color: #fff; }

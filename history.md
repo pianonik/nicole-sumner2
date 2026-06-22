@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-06-22 — Categorized photo gallery (elleniya-style)
+
+**Nicole:** "we gave you a whole shitload of photos - where can they go? Maybe make a photo gallery categorized? … just rip off what we did for ~/Developer/elleniya … take a shot at organizing the images we already have. Skip the images that seem abstract or have the word abstract in the name or folder" + "folder name"
+
+**Claude:** Ported the elleniya gallery mechanism (thumbnail grid + lightbox with prev/next/keyboard nav) into the Artways brand, categorized by source-folder name:
+- New `scripts/build-galleries.sh` — deterministically optimizes each photo into a full (≤1600px) + thumbnail (≤600px) under `assets/galleries/<slug>/`, generates each `gallery-<slug>.html` and the `gallery.html` index. Re-runnable.
+- **5 galleries, 81 photos:** Play & Teaching (25), In the Classroom & Beyond (35), Early Childhood (10), Poetry Workshops (6), Outdoors & Makers (5).
+- Added gallery CSS + lightbox JS; wired "Gallery" into nav + footer on all pages.
+- **Skipped** per instruction: anything abstract (Abstract photos/text, Backgrounds, Textures) plus screenshots/logos. Also left out the clearly third-party "topical" folders (Bahareh Bisheh art, Sir Ken Robinson, Territory of Play film stills, Vox Video Lab, Play_humans/animals found photos, Brain/Maps/Human Pyramid/Interdisciplinary, Nature) — those need permission before publishing.
+- **Open caveat:** galleries include children's faces (her own teaching photos); flagged for a blur/consent decision before wide promotion.
+
 ## 2026-06-22 — Added Resources page, Play Statements, and rhizome posters
 
 **Nicole:** "add these to the mix in a way that makes sense: Nicole's Play Wheel_web work by Rebecca · Twitter_My Posters · My Play Statements copy.docx · Sumner_Play Resources list copy.docx"

@@ -16,11 +16,29 @@ nicole-sumner2/
 ├── why-play.html     # "Why Play?" manifesto + "what play is" + Play Statements (+ rhizome poster)
 ├── playshops.html    # 7 featured Playshops + spoken-word section + full 6-theme menu
 ├── resources.html    # Play library: films, organizations & journals, frameworks, books
+├── gallery.html      # Photo gallery index (category cards)
+├── gallery-*.html    # GENERATED per-category galleries (grid + lightbox)
 ├── about.html        # Bio, publications, testimonials
 ├── css/style.css     # Brand palette + all components
-├── js/main.js        # Mobile nav, rotating hero word, footer year
-└── assets/img/       # Logo + curated, optimized photos (her own work)
+├── js/main.js        # Mobile nav, rotating hero word, lightbox, footer year
+├── scripts/
+│   └── build-galleries.sh  # Optimizes photos + generates gallery pages from folders
+└── assets/
+    ├── img/          # Logo + curated, optimized photos (her own work)
+    └── galleries/    # GENERATED per-gallery full + thumbnail images
 ```
+
+## Photo galleries
+
+`scripts/build-galleries.sh` builds the galleries from Nicole's own photo folders in the (gitignored) source archive — categorized by **folder name**. It optimizes each photo to a full (≤1600px) + thumbnail (≤600px), then generates `gallery-<slug>.html` (grid + lightbox, mechanism adapted from `~/Developer/elleniya`) and the `gallery.html` index. Re-run it whenever the source folders change:
+
+```
+bash scripts/build-galleries.sh
+```
+
+Current galleries: Play & Teaching · In the Classroom & Beyond · Early Childhood · Poetry Workshops · Outdoors & Makers (81 photos). Abstract/background/screenshot images and third-party "topical" folders are excluded.
+
+> The galleries include children's faces from Nicole's own teaching photos — confirm consent (or blur) before promoting widely.
 
 Contact is a `mailto:sumnernicole@gmail.com` throughout (the "Book a Playshop" button); a dedicated contact form can be added later.
 

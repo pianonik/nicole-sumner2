@@ -252,6 +252,47 @@ section.block { padding: 5rem 0; }
 .res-cols .res-list li { break-inside: avoid; margin-bottom: 0.55rem; }
 @media (max-width: 760px) { .res-cols { columns: 1; } .stmt-grid { grid-template-columns: 1fr; } }
 
+/* ---------------- GALLERY INDEX ---------------- */
+.gal-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px,1fr)); gap: 1.4rem; }
+.gal-cat {
+  display: block; text-decoration: none; color: var(--ink);
+  border: 2px solid var(--black); border-radius: 6px; overflow: hidden;
+  background: var(--card); transition: transform .14s, box-shadow .14s;
+}
+.gal-cat:hover { transform: translate(-3px,-3px); box-shadow: 7px 7px 0 var(--gc, var(--red)); }
+.gal-cat .cover { aspect-ratio: 4/3; overflow: hidden; border-bottom: 2px solid var(--black); }
+.gal-cat .cover img { width: 100%; height: 100%; object-fit: cover; }
+.gal-cat .meta { padding: 1rem 1.2rem; }
+.gal-cat h3 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: 1.12rem; letter-spacing: -0.01em; }
+.gal-cat .cnt { font-family: var(--font-display); font-weight: 800; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gc, var(--red)); margin-top: 0.3rem; }
+
+/* ---------------- GALLERY GRID ---------------- */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); gap: 0.9rem; }
+.gallery-item {
+  cursor: pointer; border: 2px solid var(--black); border-radius: 4px; overflow: hidden;
+  background: var(--card); aspect-ratio: 1/1; transition: transform .12s, box-shadow .12s;
+}
+.gallery-item:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--cyan); }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gal-back { font-family: var(--font-display); font-weight: 800; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); text-decoration: none; }
+.gal-back:hover { text-decoration: underline; }
+
+/* ---------------- LIGHTBOX ---------------- */
+.lightbox { display: none; position: fixed; inset: 0; z-index: 2000; background: rgba(21,19,15,0.94); }
+.lightbox.active { display: flex; align-items: center; justify-content: center; }
+.lightbox-img { max-width: 90vw; max-height: 86vh; border: 3px solid var(--paper); box-shadow: 0 10px 40px rgba(0,0,0,0.6); }
+.lightbox button {
+  position: absolute; background: var(--red); color: #fff; border: 2px solid var(--paper);
+  font-family: var(--font-display); font-weight: 900; cursor: pointer; line-height: 1;
+  width: 48px; height: 48px; display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; transition: transform .12s;
+}
+.lightbox button:hover { transform: scale(1.08); }
+.lightbox-close { top: 1.2rem; right: 1.2rem; }
+.lightbox-prev { left: 1.2rem; top: 50%; transform: translateY(-50%); }
+.lightbox-next { right: 1.2rem; top: 50%; transform: translateY(-50%); }
+.lightbox-prev:hover, .lightbox-next:hover { transform: translateY(-50%) scale(1.08); }
+
 /* ---------------- CTA STRIP ---------------- */
 .cta { background: var(--red); color: #fff; text-align: center; }
 .cta h2 { font-family: var(--font-display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.8rem,4vw,2.8rem); line-height: 1.04; margin-bottom: 1rem; color: #fff; }

@@ -17,6 +17,17 @@ See history.md for the narrative and README.md for how things are built/deployed
 
 ## Content to add / finish
 
+### Awaiting content from Nicole (her 2026-06-22 email edits)
+HTML-comment markers are already in place at each insertion point — just drop the
+content in when she sends it.
+- Resources: "Featured Resources" group (~19 current videos, films, podcasts,
+  websites & print publications on Play & Arts Integration, e.g. Destiny Youth
+  Arts film). Marker at top of `resources.html`, above "Films on Play".
+- About: updated bio to replace the "She is…" and "Nicole holds…" paragraphs.
+  Marker above those paragraphs in `about.html`.
+- About: "Selected International Presentations" section from her résumé. Marker
+  below the publications list in `about.html`.
+
 - Gallery edits: prune/reorder photos, move between galleries, fold in more of
   her own folders (e.g. Play_Messy, Play_Snow) if wanted. Re-run
   `scripts/build-galleries.sh` after changing source folders.
@@ -47,6 +58,11 @@ See history.md for the narrative and README.md for how things are built/deployed
 
 ## Fixes / work that landed
 
+- 2026-06-22 — Nicole's email edits (the doable subset): About page now carries a
+  cultural-humility "shoulders I stand on" paragraph (drawn from the Courageous
+  Teachers site's Brave Voices & Cultural Humility slides); "Writing &
+  Publications" renamed to "Selected Publications" with publication years removed.
+  Markers left in place for the three NS-will-provide items (see above).
 - 2026-06-22 — Categorized photo gallery (grid + lightbox), 5 galleries / 81
   photos, build-galleries.sh; "Gallery" in nav + footer. Commit 1f176f5.
 - 2026-06-22 — Resources page, Play Statements bands, rhizome posters. Commit 5182896.
